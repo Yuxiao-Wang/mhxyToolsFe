@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>梦幻西游综合计算器</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow">MHXY Tools</p>
+        <h1>梦幻西游综合计算器</h1>
+          <p class="hero__text">
+            一个可直接本地打开运行的原生工具集合。当前已接入第一个正式计算器，用于试算法系武器伤害与附加属性带来的法伤收益。
+          </p>
+      </div>
+      <div class="hero__badge">
+        <span>纯前端</span>
+        <span>本地运行</span>
+        <span>易扩展</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>计算器列表</h2>
+          <div id="calculator-nav" class="calculator-nav"></div>
+        </section>
+      </aside>
+
+      <section class="content">
+        <div class="section-head">
+          <div>
+            <p class="section-head__eyebrow">Calculators</p>
+            <h2>计算器列表</h2>
+          </div>
+          <p class="section-head__text">
+            当前已接入法系武器计算器，后续可以继续扩展人物、装备、召唤兽、经脉等模块。
+          </p>
+        </div>
+
+        <div id="calculator-detail"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/calculators/magicWeapon.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
